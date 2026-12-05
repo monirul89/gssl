@@ -2,6 +2,7 @@
 import email
 from pathlib import Path
 import os
+import sys
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = 'django-insecure-0)@1n9oyv&jh8e6xt9u9bn$v@_nqds*f5&yod9ncd72$c@v(!o'
@@ -9,7 +10,6 @@ SECRET_KEY = 'django-insecure-0)@1n9oyv&jh8e6xt9u9bn$v@_nqds*f5&yod9ncd72$c@v(!o
 DEBUG = True
 
 ALLOWED_HOSTS = ['*']
-
 
 # Application definition
 
@@ -52,7 +52,6 @@ TEMPLATES = [
 ]
 WSGI_APPLICATION = 'guerillassltdbd.wsgi.application'
 
-
 # Database
 # https://docs.djangoproject.com/en/6.1/ref/settings/#databases
 
@@ -62,7 +61,6 @@ DATABASES = {
         'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
-
 
 # Password validation
 # https://docs.djangoproject.com/en/6.1/ref/settings/#auth-password-validators
@@ -82,7 +80,6 @@ AUTH_PASSWORD_VALIDATORS = [
     },
 ]
 
-
 # Internationalization
 # https://docs.djangoproject.com/en/6.1/topics/i18n/
 
@@ -93,6 +90,11 @@ AUTH_PASSWORD_VALIDATORS = [
 # USE_I18N = True
 
 # USE_TZ = True
+
+stdout_reconfigure = getattr(sys.stdout, 'reconfigure', None)
+if callable(stdout_reconfigure):
+    stdout_reconfigure(encoding='utf-8')
+
 LANGUAGE_CODE = 'en-us'
 
 # Set your local timezone here
@@ -106,7 +108,7 @@ EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_PORT = 587
 EMAIL_USE_TLS = True
 EMAIL_HOST_USER = 'monirul89@gmail.com'
-EMAIL_HOST_PASSWORD = 'wqzx ztpi pkzo gpxc' # Use a Google App Password
+EMAIL_HOST_PASSWORD = 'wqzx ztpi pkzo gpxc'  # Use a Google App Password
 DEFAULT_FROM_EMAIL = 'monirul89@gmail.com'
 
 # STATIC_URL = 'static/'
@@ -120,13 +122,10 @@ DEFAULT_FROM_EMAIL = 'monirul89@gmail.com'
 # DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 # STATIC_ROOT = os.path.join(BASE_DIR, 'media')
 
-
 # STATIC_URL = '/static/'
 # STATICFILES_DIRS = [
 #     BASE_DIR / 'static',
 # ]
-
-
 
 STATIC_URL = '/static/'
 STATICFILES_DIRS = [os.path.join(BASE_DIR, 'static')]
@@ -148,16 +147,13 @@ DATA_UPLOAD_MAX_NUMBER_FIELDS = None
 # LOGIN_URL = '/hr/'
 # LOGIN_REDIRECT_URL = '/hr/main-dashboard/'
 
-
-
 CORS_ORIGIN_ALLOW_ALL = True
 # CORS_ORIGIN_WHITELIST = (
 #   'http://64.227.150.140/',
 # )
 
-
 ####################################
-    ##  CKEDITOR CONFIGURATION ##
+    # #  CKEDITOR CONFIGURATION ##
 ####################################
 
 CKEDITOR_UPLOAD_PATH = 'uploads/'

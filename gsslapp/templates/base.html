@@ -32,7 +32,7 @@
     </div>
     <header class="header">
         <div class="container nav-wrap">
-            <a class="brand" href="#home" aria-label="Guerilla Security Service Limited">
+            <a class="brand" href="{% url 'home' %}" aria-label="Guerilla Security Service Limited">
                 <img src="{% static 'assets/logo.png' %}" alt="GSSL Logo">
                 <div>
                   <strong>GSSL</strong>
@@ -41,12 +41,12 @@
             </a>
             <button class="menu-btn" aria-label="Open menu">☰</button>
             <nav class="nav">
-                <a href="#home" data-en="Home" data-bn="হোম"></a>
-                <a href="#about" data-en="About Us" data-bn="আমাদের সম্পর্কে"></a>
-                <a href="#services" data-en="Services" data-bn="সেবাসমূহ"></a>
-                <a href="#why-us" data-en="Why GSSL" data-bn="কেন GSSL"></a>
-                <a href="#management" data-en="Management" data-bn="পরিচালনা"></a>
-                <a href="#contact" data-en="Contact" data-bn="যোগাযোগ"></a>
+                <a href="{% url 'home' %}" data-en="Home" data-bn="হোম"></a>
+                <a href="{% url 'home' %}#about" data-en="About Us" data-bn="আমাদের সম্পর্কে"></a>
+                <a href="{% url 'home' %}#services" data-en="Services" data-bn="সেবাসমূহ"></a>
+                <a href="{% url 'home' %}#why-us" data-en="Why GSSL" data-bn="কেন GSSL"></a>
+                <a href="{% url 'home' %}#management" data-en="Management" data-bn="পরিচালনা"></a>
+                <a href="{% url 'home' %}#contact" data-en="Contact" data-bn="যোগাযোগ"></a>
             </nav>
             <div class="language-switch" aria-label="Language selector">
                 <button class="lang active" data-lang="en">EN</button>

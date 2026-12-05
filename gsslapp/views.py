@@ -3,7 +3,7 @@ import smtplib
 
 from django.conf import settings
 from django.contrib import messages
-from django.core.mail import BadHeaderError, send_mail
+from django.core.mail import send_mail
 from django.shortcuts import redirect, render
 from django.urls import reverse
 from django.views.decorators.http import require_POST
@@ -14,7 +14,7 @@ from .models import ContactInformation
 logger = logging.getLogger(__name__)
 
 
-def home(request):    
+def home(request): 
     contact = ContactInformation.objects.first()
     return render(request, "home/index.html", {"contact": contact})
 
@@ -51,19 +51,19 @@ def send_inquiry(request):
         service=service,
         message=message_text,
     )
-    print(f"send_inquiry called with name: {name}, phone: {phone}, email: {email}, service: {service}, message: {message}")
+
     subject = f"New Inquiry: {inquiry.get_service_display()} from {name}"
     try:
         sent_count = send_mail(
-            subject= subject,
-            message= name + "\n" + phone + "\n" + email + "\n" + service + "\n" + message,
+            subject=subject,
+            message=name + "\n" + phone + "\n" + email + "\n" + service + "\n" + message,
             from_email="monirul89@gmail.com",
-            recipient_list=["mo7rul@gmail.com", "monir7team@gmail.com",],
+            recipient_list=["mo7rul@gmail.com", "monir7team@gmail.com", ],
             fail_silently=False,
         )
         sent_count = send_mail(
             subject=f"Thank you, {name}!",
-            message= f'Thank you, {name}! Your registration for {service} has been' + ' successfully submitted. We will contact you soon.',
+            message=f'Thank you, {name}! Your registration for {service} has been' + ' successfully submitted. We will contact you soon.',
             from_email="monirul89@gmail.com",
             recipient_list=[email],
             fail_silently=False,
@@ -78,7 +78,6 @@ def send_inquiry(request):
             messages.error(request, "Email backend did not send the message.")
 
     return redirect(f"{reverse('home')}#contact")
-
 
 # def send_inquiry(request):
 #     if request.method == "POST":

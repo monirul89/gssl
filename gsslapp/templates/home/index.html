@@ -36,7 +36,7 @@
 {% block content %}
 
     
-
+    <!--Slide-->
     <section id="home-slide" class="slide-hero">
         <div class="swiper heroSlide">
             <div class="swiper-wrapper">
@@ -79,6 +79,7 @@
                       </div>
                     </div> 
                 </div>
+                <!--
                 <div class="swiper-slide">
                   <img src="{% static 'assets/gallery/salute-formation.jpg' %}" alt="GSSL gallery">
                 </div>
@@ -87,14 +88,16 @@
                 </div>
                 <div class="swiper-slide">
                   <img src="{% static 'assets/gallery/training-formation.jpg' %}" alt="GSSL gallery">
-                </div>
+                </div>-->
             </div>
-            {% comment %} <div class="swiper-button-next next-btn"></div>
-            <div class="swiper-button-prev prev-btn"></div> {% endcomment %}
-            <div class="swiper-pagination"></div>
+            <!--<div class="swiper-button-next next-btn"></div>
+            <div class="swiper-button-prev prev-btn"></div>
+            <div class="swiper-pagination"></div>-->
         </div>
     </section>
 
+
+    <!--Stats-->
     <section class="stats">
       <div class="container stats-grid">
         <div><strong>GSSL</strong><span data-en="Security Solutions" data-bn="নিরাপত্তা সমাধান"></span></div>
@@ -103,6 +106,8 @@
         <div><strong>24/7</strong><span data-en="Security Commitment" data-bn="নিরাপত্তার অঙ্গীকার"></span></div>
       </div>
     </section>
+
+    <!--About-->
     <section id="about" class="section about">
       <div class="container two-col">
         <div>
@@ -117,6 +122,8 @@
         </div>
       </div>
     </section>
+
+    <!--Services-->
     <section id="services" class="section dark-section">
       <div class="container">
         <div class="section-head">
@@ -144,6 +151,8 @@
         </div>
       </div>
     </section>
+
+    <!--Why-us-->
     <section id="why-us" class="section why">
       <div class="container">
         <div class="section-head">
@@ -165,6 +174,8 @@
         </div>
       </div>
     </section>
+
+    <!--Management-->
     <section id="management" class="section management">
       <div class="container management-box">
         <div class="management-mark">GSSL</div>
@@ -177,29 +188,32 @@
         </div>
       </div>
     </section>
+
+
+    <!--Gallery-->
     <section id="gallery" class="gallery-section section" aria-label="Photo Gallery">
       <div class="gallery-container">
         <div class="gallery-header">
           <div>
-            <h2 data-en="Our Recent Highlights &lt;/span&gt;" data-bn="আমাদের সাম্প্রতিক উল্লেখযোগ্য বিষয়সমূহ">Our <span> Recent Highlights</span></h2>
-            <p class="gallery-subtitle">A quick look at our latest projects, events, and moments.</p>
+            <h2 data-en="Our Gallery &lt;/span&gt;" data-bn="গ্যালারি">Our <span> Gallery </span></h2>
+            <p data-en="Explore our projects, events, and memorable moments. &lt;/span&gt;" class="gallery-subtitle" data-bn="কাজের ফাঁকে স্মরণীয় কিছু মুহূর্ত"></p>
           </div>
           <a href="{% url 'gallery' %}" class="gallery-cta-btn" data-bn="পুরো গ্যালারি দেখুন  &rarr;" data-en="View All Gallery &rarr;"></a>
         </div>
     
         <div class="gallery-grid">
-          <a href="http://lokeshdhakar.com/projects/lightbox2/images/image-1.jpg" data-lightbox="home-gallery" data-title="Project Showcase" class="gallery-item gallery-item-featured">
-            <img src="http://lokeshdhakar.com/projects/lightbox2/images/thumb-1.jpg" alt="Project showcase highlight" loading="lazy">
+          <a href="{% static 'assets/gallery/salute-formation.jpg' %}" data-lightbox="home-gallery" data-title="Project Showcase" class="gallery-item gallery-item-featured">
+            <img src="{% static 'assets/gallery/salute-formation.jpg' %}" alt="Project showcase highlight" loading="lazy">
             <span class="gallery-caption">Project Showcase</span>
           </a>
     
-          <a href="http://lokeshdhakar.com/projects/lightbox2/images/image-2.jpg" data-lightbox="home-gallery" data-title="Team Workshop" class="gallery-item">
-            <img src="http://lokeshdhakar.com/projects/lightbox2/images/thumb-2.jpg" alt="Team workshop session" loading="lazy">
+          <a href="{% static 'assets/gallery/self-defense.jpg' %}" data-lightbox="home-gallery" data-title="Team Workshop" class="gallery-item">
+            <img src="{% static 'assets/gallery/self-defense.jpg' %}" alt="Team workshop session" loading="lazy">
             <span class="gallery-caption">Team Workshop</span>
           </a>
     
-          <a href="http://lokeshdhakar.com/projects/lightbox2/images/image-3.jpg" data-lightbox="home-gallery" data-title="Client Event" class="gallery-item">
-            <img src="http://lokeshdhakar.com/projects/lightbox2/images/thumb-3.jpg" alt="Client event highlights" loading="lazy">
+          <a href="{% static 'assets/gallery/training-formation.jpg' %}" data-lightbox="home-gallery" data-title="Client Event" class="gallery-item">
+            <img src="{% static 'assets/gallery/training-formation.jpg' %}" alt="Client event highlights" loading="lazy">
             <span class="gallery-caption">Client Event</span>
           </a>
     
@@ -220,6 +234,7 @@
       </div>
     </section>
     
+    <!--Reviews-->
     <section id="reviews" class="reviews-section dark-section" aria-label="Customer Reviews">
       <div class="reviews-container">
         <div class="reviews-header">
@@ -270,6 +285,7 @@
       </div>
     </section>
     
+    <!--Contact-->
     <section id="contact" class="section contact">
       <div class="container contact-grid">
         <div>
