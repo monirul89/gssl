@@ -1,0 +1,80 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %} Gallery | GSSL {% endblock %}
+{% block extra_head %}
+<link rel="stylesheet" href="https://lokeshdhakar.com/projects/lightbox3/lightbox3.css">
+
+{% endblock %}
+{% block content %}
+
+<section id="gallery" class="home-gallery-section" aria-label="Photo Gallery">
+    <div class="gallery-container">
+        <div class="gallery-header">
+            <div>
+            <h2>Our Gallery</h2>
+            <p class="gallery-subtitle">A quick look at our latest projects, events, and moments.</p>
+            </div>
+        </div>
+        <div class="gallery-grid">
+            <a href="http://lokeshdhakar.com/projects/lightbox2/images/image-1.jpg" data-lightbox="home-gallery" data-title="Project Showcase" class="gallery-item gallery-item-featured">
+                <img src="http://lokeshdhakar.com/projects/lightbox2/images/thumb-1.jpg" alt="Project showcase highlight" loading="lazy">
+            <span class="gallery-caption">Project Showcase</span>
+            </a>
+    
+            <a href="http://lokeshdhakar.com/projects/lightbox2/images/image-2.jpg" data-lightbox="home-gallery" data-title="Team Workshop" class="gallery-item">
+                <img src="http://lokeshdhakar.com/projects/lightbox2/images/thumb-2.jpg" alt="Team workshop session" loading="lazy">
+            <span class="gallery-caption">Team Workshop</span>
+            </a>
+    
+            <a href="http://lokeshdhakar.com/projects/lightbox2/images/image-3.jpg" data-lightbox="home-gallery" data-title="Client Event" class="gallery-item">
+                <img src="http://lokeshdhakar.com/projects/lightbox2/images/thumb-3.jpg" alt="Client event highlights" loading="lazy">
+            <span class="gallery-caption">Client Event</span>
+            </a>
+    
+            <a href="http://lokeshdhakar.com/projects/lightbox2/images/image-4.jpg" data-lightbox="home-gallery" data-title="Behind the Scenes" class="gallery-item">
+                <img src="http://lokeshdhakar.com/projects/lightbox2/images/thumb-4.jpg" alt="Behind the scenes look" loading="lazy">
+            <span class="gallery-caption">Behind the Scenes</span>
+            </a>
+    
+            <a href="http://lokeshdhakar.com/projects/lightbox2/images/image-5.jpg" data-lightbox="home-gallery" data-title="Community Meetup" class="gallery-item">
+                <img src="http://lokeshdhakar.com/projects/lightbox2/images/thumb-5.jpg" alt="Community meetup photo" loading="lazy">
+            <span class="gallery-caption">Community Meetup</span>
+            </a>
+        </div>
+
+        </div>
+    </section>
+    {% comment %} 
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <div class="gallery-grid">
+                {% for image in images %}
+                    <div class="gallery-item">
+                        <img src="{{ image.image.url }}" alt="{{ image.title }}">
+                        <div class="gallery-item-overlay">
+                            <h3>{{ image.title }}</h3>
+                            <p>{{ image.description }}</p>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+    </section> {% endcomment %}
+
+{% endblock %}
+
+{% block script-footer %} 
+<script src="https://lokeshdhakar.com/projects/lightbox3/lightbox-plus-jquery.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-bash.min.js"></script>
+
+<script type="text/javascript">
+    Lightbox.init({
+        springOpen:  { stiffness: 260, damping: 24 },
+        springClose: { stiffness: 300, damping: 28 },
+    });
+</script>
+{% endblock %}

@@ -9,18 +9,18 @@ html {
 }
 
 body {
-    font-family: Inter,Arial,sans-serif;
+    font-family: Inter, Arial, sans-serif;
     color: #10231a;
     background: #fff;
     line-height: 1.65
 }
 
 body.bn {
-    font-family: "Noto Sans Bengali",Inter,sans-serif
+    font-family: "Noto Sans Bengali", Inter, sans-serif
 }
 
 .container {
-    width: min(1180px,92%);
+    width: min(1180px, 92%);
     margin: auto
 }
 
@@ -51,7 +51,7 @@ body.bn {
     position: sticky;
     top: 0;
     z-index: 20;
-    background: rgba(255,255,255,.96);
+    background: rgba(255, 255, 255, .96);
     backdrop-filter: blur(16px);
     border-bottom: 1px solid #e8eee9
 }
@@ -142,7 +142,7 @@ body.bn {
 .hero {
     position: relative;
     overflow: hidden;
-    background: radial-gradient(circle at 75% 30%,rgba(15,110,63,.32),transparent 34%),linear-gradient(125deg,#031b10,#063b22 55%,#032516);
+    background: radial-gradient(circle at 75% 30%, rgba(15, 110, 63, .32), transparent 34%), linear-gradient(125deg, #031b10, #063b22 55%, #032516);
     color: #fff;
     min-height: 690px;
     display: flex;
@@ -153,7 +153,7 @@ body.bn {
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(120deg,transparent 55%,rgba(227,27,35,.08) 55%,rgba(227,27,35,.08) 70%,transparent 70%);
+    background: linear-gradient(120deg, transparent 55%, rgba(227, 27, 35, .08) 55%, rgba(227, 27, 35, .08) 70%, transparent 70%);
     pointer-events: none
 }
 
@@ -164,7 +164,7 @@ body.bn {
     border-radius: 50%;
     right: -140px;
     top: 90px;
-    background: rgba(227,27,35,.13);
+    background: rgba(227, 27, 35, .13);
     filter: blur(10px)
 }
 
@@ -177,7 +177,8 @@ body.bn {
     z-index: 2
 }
 
-.eyebrow,.section-kicker {
+.eyebrow,
+.section-kicker {
     font-size: 11px;
     letter-spacing: 2.4px;
     font-weight: 800;
@@ -190,7 +191,7 @@ body.bn {
 }
 
 .hero h1 {
-    font-size: clamp(42px,6vw,72px);
+    font-size: clamp(42px, 6vw, 72px);
     line-height: 1.02;
     letter-spacing: -2.8px;
     max-width: 700px
@@ -279,9 +280,9 @@ body.bn {
     width: 390px;
     height: 390px;
     border-radius: 50%;
-    background: linear-gradient(145deg,#0b5a34,#021b10);
-    border: 1px solid rgba(245,190,66,.55);
-    box-shadow: 0 35px 80px rgba(0,0,0,.35);
+    background: linear-gradient(145deg, #0b5a34, #021b10);
+    border: 1px solid rgba(245, 190, 66, .55);
+    box-shadow: 0 35px 80px rgba(0, 0, 0, .35);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -294,7 +295,7 @@ body.bn {
     content: "";
     position: absolute;
     inset: 18px;
-    border: 1px solid rgba(245,190,66,.35);
+    border: 1px solid rgba(245, 190, 66, .35);
     border-radius: 50%
 }
 
@@ -303,7 +304,7 @@ body.bn {
     width: 300px;
     height: 300px;
     border-radius: 50%;
-    border: 1px dashed rgba(255,255,255,.18)
+    border: 1px dashed rgba(255, 255, 255, .18)
 }
 
 .hero-logo {
@@ -335,18 +336,19 @@ body.bn {
 
 .floating-card {
     position: absolute;
-    background: rgba(255,255,255,.95);
+    background: rgba(255, 255, 255, .95);
     color: #123123;
     border-radius: 12px;
     padding: 12px 16px;
     display: flex;
     gap: 11px;
     align-items: center;
-    box-shadow: 0 18px 50px rgba(0,0,0,.25);
+    box-shadow: 0 18px 50px rgba(0, 0, 0, .25);
     min-width: 205px
 }
 
-.floating-card b,.floating-card small {
+.floating-card b,
+.floating-card small {
     display: block
 }
 
@@ -395,12 +397,12 @@ body.bn {
 
 .stats-grid {
     display: grid;
-    grid-template-columns: repeat(4,1fr)
+    grid-template-columns: repeat(4, 1fr)
 }
 
 .stats-grid>div {
     padding: 23px 18px;
-    border-right: 1px solid rgba(255,255,255,.25);
+    border-right: 1px solid rgba(255, 255, 255, .25);
     text-align: center
 }
 
@@ -430,7 +432,7 @@ body.bn {
 }
 
 .section h2 {
-    font-size: clamp(34px,4.5vw,55px);
+    font-size: clamp(34px, 4.5vw, 55px);
     line-height: 1.08;
     letter-spacing: -1.8px;
     color: #0a2819
@@ -461,7 +463,8 @@ body.bn {
     color: #f22b34
 }
 
-.dark-section h2,.management h2 {
+.dark-section h2,
+.management h2 {
     color: #fff
 }
 
@@ -481,21 +484,21 @@ body.bn {
 
 .service-grid {
     display: grid;
-    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 15px
 }
 
 .service-card {
     padding: 30px;
-    background: linear-gradient(145deg,#0a3a24,#062b1a);
-    border: 1px solid rgba(255,255,255,.09);
+    background: linear-gradient(145deg, #0a3a24, #062b1a);
+    border: 1px solid rgba(255, 255, 255, .09);
     min-height: 220px;
     transition: .25s
 }
 
 .service-card:hover {
     transform: translateY(-5px);
-    border-color: rgba(227,27,35,.55)
+    border-color: rgba(227, 27, 35, .55)
 }
 
 .service-card>span {
@@ -520,7 +523,7 @@ body.bn {
 
 .feature-grid {
     display: grid;
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 16px
 }
 
@@ -546,13 +549,14 @@ body.bn {
     color: #66766d
 }
 
+.reviews-section,
 .management {
     background: #062b19
 }
 
 .management-box {
-    background: linear-gradient(120deg,#0a4b2b,#062a19);
-    border: 1px solid rgba(255,255,255,.1);
+    background: linear-gradient(120deg, #0a4b2b, #062a19);
+    border: 1px solid rgba(255, 255, 255, .1);
     padding: 60px;
     display: grid;
     grid-template-columns: 180px 1fr;
@@ -573,6 +577,7 @@ body.bn {
     letter-spacing: 5px
 }
 
+.reviews-header h2,
 .management h2 {
     font-size: 42px;
     margin-bottom: 4px
@@ -600,20 +605,23 @@ body.bn {
     margin-bottom: 18px
 }
 
-.contact> .container p {
+.contact>.container p {
     color: #637269
 }
-.contact> .container .success p {
+
+.contact>.container .success p {
     color: #0b9341;
     font-weight: 600;
 }
+
 .contact-list {
     margin-top: 30px;
     display: grid;
     gap: 8px
 }
 
-.contact-list>a,.contact-list>div {
+.contact-list>a,
+.contact-list>div {
     padding: 15px 0;
     border-bottom: 1px solid #e4eae6;
     text-decoration: none;
@@ -651,7 +659,9 @@ body.bn {
     color: #294538
 }
 
-.contact-form input,.contact-form textarea,.contact-form select {
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
     width: 100%;
     padding: 12px 13px;
     border: 1px solid #d6e0da;
@@ -662,7 +672,9 @@ body.bn {
     outline: none
 }
 
-.contact-form input:focus,.contact-form textarea:focus,.contact-form select:focus {
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
     border-color: #0a7041
 }
 
@@ -722,7 +734,8 @@ body.bn {
     margin-bottom: 17px
 }
 
-.footer a,.footer span {
+.footer a,
+.footer span {
     display: block;
     color: #a9b9af;
     text-decoration: none;
@@ -731,7 +744,7 @@ body.bn {
 }
 
 .copyright {
-    border-top: 1px solid rgba(255,255,255,.08);
+    border-top: 1px solid rgba(255, 255, 255, .08);
     padding: 17px 0;
     font-size: 10px
 }
@@ -741,17 +754,21 @@ body.bn {
     justify-content: space-between
 }
 
-.bn .hero h1,.bn .section h2 {
+.bn .hero h1,
+.bn .section h2 {
     letter-spacing: -.8px
 }
 
-.bn .nav a,.bn .btn,.bn .service-card,.bn .feature {
-    font-family: "Noto Sans Bengali",Inter,sans-serif
+.bn .nav a,
+.bn .btn,
+.bn .service-card,
+.bn .feature {
+    font-family: "Noto Sans Bengali", Inter, sans-serif
 }
 
 @media(max-width: 980px) {
     .nav {
-        display:none
+        display: none
     }
 
     .menu-btn {
@@ -780,7 +797,9 @@ body.bn {
         padding: 90px 0
     }
 
-    .hero-grid,.two-col,.contact-grid {
+    .hero-grid,
+    .two-col,
+    .contact-grid {
         grid-template-columns: 1fr
     }
 
@@ -789,11 +808,11 @@ body.bn {
     }
 
     .service-grid {
-        grid-template-columns: repeat(2,1fr)
+        grid-template-columns: repeat(2, 1fr)
     }
 
     .feature-grid {
-        grid-template-columns: repeat(2,1fr)
+        grid-template-columns: repeat(2, 1fr)
     }
 
     .section-head {
@@ -816,7 +835,7 @@ body.bn {
 
 @media(max-width: 620px) {
     .topbar-inner {
-        padding:8px 0;
+        padding: 8px 0;
         align-items: flex-start
     }
 
@@ -889,14 +908,16 @@ body.bn {
     }
 
     .stats-grid>div {
-        border-bottom: 1px solid rgba(255,255,255,.25)
+        border-bottom: 1px solid rgba(255, 255, 255, .25)
     }
 
     .section {
         padding: 75px 0
     }
 
-    .service-grid,.feature-grid,.footer-grid {
+    .service-grid,
+    .feature-grid,
+    .footer-grid {
         grid-template-columns: 1fr
     }
 
